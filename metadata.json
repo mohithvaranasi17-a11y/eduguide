@@ -1,0 +1,7 @@
+{
+  "name": "Copy of EduGuide AI - College Helpdesk",
+  "description": "A sophisticated AI-powered helpdesk for college students that categorizes queries and provides accurate information from a dynamic knowledge base.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
